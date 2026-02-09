@@ -247,42 +247,7 @@ src/main/java/com/securonix/siem/
 
 ---
 
-## 🔥 Why This Project Stands Out for Securonix
 
-### ✨ Direct Domain Alignment
-- **SIEM Core Functionality** - Log ingestion, parsing, analysis
-- **UEBA Concepts** - User behavior analytics, risk scoring
-- **Threat Detection** - Rule-based detection algorithms
-- **Real-time Processing** - Queue-based event handling
-
-### 💻 Technical Depth
-- **Data Structures** - HashMap, Queue, PriorityQueue (real-world usage)
-- **Algorithms** - Time-window analysis, scoring algorithms
-- **Concurrency** - ExecutorService, BlockingQueue, thread-safe operations
-- **OOP Design** - Clean architecture, service layer pattern
-
-### 🎓 Interview-Ready
-Every component demonstrates skills Securonix looks for:
-- Large-scale log processing
-- Efficient data structures
-- Multithreading for performance
-- RESTful API design
-- Database operations
-
----
-
-## 🚀 Future Enhancements
-
-- [ ] JWT Authentication
-- [ ] MySQL integration
-- [ ] Elasticsearch integration
-- [ ] Machine Learning-based anomaly detection
-- [ ] Dashboard UI (React/Angular)
-- [ ] Kafka integration for stream processing
-- [ ] Docker containerization
-- [ ] Kubernetes deployment
-
----
 
 ## 📖 Technologies Used
 
@@ -301,30 +266,13 @@ Every component demonstrates skills Securonix looks for:
 
 ## 👨‍💻 Author
 
-**Your Name**  
-📧 your.email@example.com  
-🔗 [LinkedIn](https://linkedin.com/in/yourprofile)  
-🐙 [GitHub](https://github.com/yourusername)
+**  Sri Raghavi N**  
+📧 sriraghavi2811@gmail.com  
+🔗 [LinkedIn]([https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/sri-raghavi-n-04177b2a0/))  
+
 
 ---
 
-## 📄 License
-
-This project is open source and available under the MIT License.
-
----
-
-## 🙏 Acknowledgments
-
-Inspired by real-world SIEM systems like:
-- Securonix SIEM
-- Splunk Enterprise Security
-- IBM QRadar
-- ArcSight
-
----
-
-**⭐ If you find this project useful for your learning or interviews, please star it!**
 
 ---
 
